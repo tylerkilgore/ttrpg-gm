@@ -1,0 +1,13 @@
+{
+  "name": "ttrpg",
+  "owner": {
+    "name": "Tyler Kilgore"
+  },
+  "plugins": [
+    {
+      "name": "ttrpg-gm",
+      "source": "./",
+      "description": "GM workflows for an Obsidian vault"
+    }
+  ]
+}
